@@ -5,7 +5,7 @@ A python console application that monitors campus devices-including **temperatur
 ## Features
 - **Object-Oriented Design:** Uses a `Device` parent class with `TempSensor`, `Printer`, and `Computer` child classes demonstrating encapsulation, inheritance, and polymorphisim.
 - **Persistent Storage:** Automatically loads and saves device records to `device_data.csv`.
-- **Alert Filtering:** Identifies overheating sensors (> 35°C), low -toner printers       (< 15%>), and over loaded computers (> 90% CPU).
+- **Alert Filtering:** Identifies overheating sensors (> 35°C), low -toner printers       (< 15%), and over loaded computers (> 90% CPU).
 - **Input Validation:** Handles invalid user entries without crashing.
 
 ## Project Structure
