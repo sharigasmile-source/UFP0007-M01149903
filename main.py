@@ -257,6 +257,9 @@ def create_device():
     print("4. General Device")
 
     choice = input("Enter your choice: ").strip()
+    if choice not in ("1", "2", "3", "4"):
+      print("Invalid device type selection.")
+      return
 
     try:
         device_id = input("Enter device ID: ").strip()
